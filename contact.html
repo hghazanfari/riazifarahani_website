@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ارتباط فوری با استاد</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+   <link href="./assets/css/all.min.css" rel="stylesheet">
+    <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./assets/css/main.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./assets/img/logo.png">
+  <style>
+    body {
+      background: #f7f7f7;
+    
+    }
+    .contact-card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .contact-btn {
+      padding: 14px;
+      font-size: 18px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .custom-alert {
+      display: none;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      animation: fadeIn 0.6s ease-in-out;
+      text-align: right;
+      direction: rtl;
+    }
+
+    .alert-success-custom {
+      background: linear-gradient(135deg, #e8f9f2, #d1f2e5);
+      border-right: 4px solid #28a745;
+      color: #155724;
+    }
+
+    .alert-error-custom {
+      background: linear-gradient(135deg, #fde8e8, #f9d6d5);
+      border-right: 4px solid #dc3545;
+      color: #721c24;
+    }
+
+    .custom-alert i {
+      margin-left: 6px;
+      font-size: 20px;
+      vertical-align: middle;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(5px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+        <nav class="navbar navbar-expand-lg bg-light fixed-top">
+      <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- دکمه منو (راست در موبایل) -->
+        <button class="navbar-toggler order-1 order-lg-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- لوگو و نام سایت -->
+        <a class="navbar-brand d-flex align-items-center order-2 order-lg-1" href="#">
+          <!-- برای کنترل ترتیب داخل لینک -->
+          <span class="site-name order-2 order-lg-1 ms-2">ریاضی فراهانی</span>
+          <img src="./assets/img/logo.png" alt="لوگو" class="order-1 order-lg-2">
+        </a>
+
+        <!-- لینک‌ها -->
+        <div class="collapse navbar-collapse order-3" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./index.html">صفحه‌نخست</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./courses.html">آموزش‌های رایگان</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./about.html">درباره استاد</a>
+            </li>
+            
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  <div class="container">
+
+    <!-- کارت تماس فوری -->
+    <div class="contact-card mt-4">
+      <h2 class="mb-4">ارتباط فوری با ما</h2>
+      <p class="text-muted">برای هماهنگی سریع یا درخواست جلسه، می‌توانید از روش‌های زیر استفاده کنید:</p>
+
+      <a href="tel:+989108571096" class="btn btn-success contact-btn w-100">
+        <i class="bi bi-telephone-fill"></i> تماس با استاد
+      </a>
+
+      <a href="https://wa.me/989108571096" class="btn btn-primary contact-btn w-100" target="_blank">
+        <i class="bi bi-whatsapp"></i> ارسال پیام در واتساپ
+      </a>
+
+      <a href="https://t.me/sggsd80" class="btn btn-info contact-btn w-100" target="_blank">
+        <i class="bi bi-telegram"></i> ارسال پیام در تلگرام
+      </a>
+
+      <hr class="mt-4 mb-3">
+      <p class="text-muted small">ساعات پاسخ‌دهی: ۸ الی ۲۲ — تمام روزهای هفته</p>
+    </div>
+
+    <!-- فرم زیر کارت -->
+    <div class="contact-card">
+      <h3 class="card-title mb-3">ارسال پیام سریع</h3>
+      <div id="form-alert" class="custom-alert"></div>
+
+      <form name="contact" method="POST" data-netlify="true" class="row g-3 needs-validation">
+        <input type="hidden" name="form-name" value="contact" />
+
+        <div class="col-md-6">
+          <label for="name" class="form-label">نام و نام خانوادگی</label>
+          <input type="text" class="form-control" id="name" name="name" required />
+        </div>
+
+        <div class="col-md-6">
+          <label for="phone" class="form-label">شماره تماس</label>
+          <input type="text" class="form-control" id="phone" name="phone" required />
+        </div>
+
+        <div class="col-12">
+          <label for="message" class="form-label">پیام / درخواست</label>
+          <textarea class="form-control" id="message" name="message" rows="3"></textarea>
+        </div>
+
+        <div class="col-12">
+          <button class="btn btn-primary w-100" type="submit">ارسال پیام</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+   <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- معرفی معلم -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">درباره‌استاد</h5>
+        <p style="line-height: 1.8;">
+          من احمدرضا فراهانی هستم، با بیش از 3 سال تجربه تدریس ریاضی در دوره اول متوسطه. 
+          هدف من آموزش مفهومی، ساده و لذت‌بخش ریاضی برای همه‌ی دانش‌آموزان است.
+        </p>
+      </div>
+
+      <!-- لینک‌های آموزشی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">منابع آموزشی</h5>
+        <ul class="list-unstyled">
+          <li><a href="./ListLessons.html" class="footer-link">ویدیوهای آموزشی ریاضی</a></li>
+          <li><a href="#" class="footer-link">نمونه سوالات امتحانی</a></li>
+          <li><a href="#" class="footer-link">نکات کنکوری و تستی</a></li>
+          <li><a href="#" class="footer-link">برنامه کلاس‌های خصوصی</a></li>
+        </ul>
+      </div>
+
+      <!-- راه‌های ارتباطی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">ارتباط با استاد</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <i class="fa-solid fa-envelope me-2 text-primary"></i> 
+            <a href="mailto:teacher@example.com" class="footer-link">teacher@example.com</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-whatsapp me-2 text-success"></i> 
+            <a href="https://wa.me/989108571096" target="_blank" class="footer-link">ارتباط در واتساپ</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-telegram me-2 text-info"></i> 
+            <a href="https://t.me/sggsd80" target="_blank" class="footer-link">کانال تلگرام</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-instagram me-2 text-danger"></i> 
+            <a href="https://instagram.com/" target="_blank" class="footer-link">صفحه اینستاگرام</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <!-- کپی‌رایت -->
+    <div class="text-center small">
+      <p class="mb-0">
+        © 2025 تمامی حقوق برای <strong>استاد احمدرضا فراهانی</strong> محفوظ است.  
+       طراحی توسط 
+       <a href="https://willowdesign.ir/" style="text-decoration: none; ">ویلو دیزاین</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- اسکریپت فرم با پیام شیک -->
+  <script>
+    (function () {
+      "use strict";
+      var forms = document.querySelectorAll(".needs-validation");
+      var alertBox = document.getElementById("form-alert");
+
+      Array.prototype.slice.call(forms).forEach(function (form) {
+        form.addEventListener(
+          "submit",
+          function (event) {
+            if (!form.checkValidity()) {
+              event.preventDefault();
+              event.stopPropagation();
+            } else {
+              event.preventDefault();
+              const formData = new FormData(form);
+
+              fetch("/", {
+                method: "POST",
+                body: formData,
+              })
+                .then(() => {
+                  alertBox.style.display = "block";
+                  alertBox.className = "custom-alert alert-success-custom";
+                  alertBox.innerHTML =
+                    '<i class="bi bi-check-circle-fill"></i> پیام شما با موفقیت ارسال شد. در اولین فرصت پاسخ داده خواهد شد.';
+                  form.reset();
+                  form.classList.remove("was-validated");
+                })
+                .catch(() => {
+                  alertBox.style.display = "block";
+                  alertBox.className = "custom-alert alert-error-custom";
+                  alertBox.innerHTML =
+                    '<i class="bi bi-x-circle-fill"></i> متأسفانه خطایی رخ داد. لطفاً دوباره تلاش کنید.';
+                });
+            }
+            form.classList.add("was-validated");
+          },
+          false
+        );
+      });
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

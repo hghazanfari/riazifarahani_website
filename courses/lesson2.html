@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../assets/css/all.min.css" rel="stylesheet">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/main.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../assets/img/logo.png">
+    
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-light fixed-top">
+      <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- دکمه منو (راست در موبایل) -->
+        <button class="navbar-toggler order-1 order-lg-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- لوگو و نام سایت -->
+        <a class="navbar-brand d-flex align-items-center order-2 order-lg-1" href="#">
+          <!-- برای کنترل ترتیب داخل لینک -->
+          <span class="site-name order-2 order-lg-1 ms-2">ریاضی فراهانی</span>
+          <img src="../assets/img/logo.png" alt="لوگو" class="order-1 order-lg-2">
+        </a>
+
+        <!-- لینک‌ها -->
+        <div class="collapse navbar-collapse order-3" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./index.html">صفحه اصلی</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./courses.html">آموزش‌های رایگان</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">درباره استاد</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#">ارتباط با استاد</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+    <!--  -->
+  <div class="container my-5 d-flex justify-content-center">
+  <div class="custom-box shadow-lg rounded-4 overflow-hidden">
+    <!-- هدر با عنوان و آیکون -->
+    <div class="box-header d-flex justify-content-between align-items-center p-3">
+      <h3 class="fw-bold text-primary mb-0">درس ریاضی و منطق تحلیلی</h3>
+      <button class="btn btn-light share-btn" onclick="shareSite()" title="اشتراک‌گذاری">
+        <i class="fas fa-share-alt text-primary"></i>
+      </button>
+    </div>
+
+    <!-- عکس -->
+    <div class="box-image">
+      <img src="https://picsum.photos/1200/500?random=10" alt="ریاضی" class="w-100 d-block">
+    </div>
+    <div style="width: 100%; height:60px;font-size:40px; padding-right:10px; margin-bottom:30px;">ویدیو آموزشی</div>
+    <!--  -->
+    <div class="container my-5 d-flex justify-content-center">
+  <div class="music-player shadow-lg rounded-4 p-4 text-center">
+    <h3 class="fw-bold text-primary mb-3">🎶 ویس آموزشی ریاضی</h3>
+
+    <!-- پخش‌کننده -->
+    <audio id="audioPlayer" controls class=" mb-4" style="width: 104%;">
+      <source src="./assets/aduio/CatchyBeatz - Da Da Da.mp3" type="audio/mpeg">
+      مرورگر شما از پخش‌کننده صوتی پشتیبانی نمی‌کند.
+    </audio>
+
+    <!-- کنترل سرعت پخش -->
+    <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+      <label for="speedControl" class="fw-semibold">سرعت پخش:</label>
+      <select id="speedControl" class="form-select w-auto">
+        <option value="0.75">0.75x</option>
+        <option value="1" selected>1x (عادی)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2x</option>
+      </select>
+    </div>
+
+    <!-- دکمه دانلود -->
+    <a href="./assets/aduio/CatchyBeatz - Da Da Da.mp3" download class="btn btn-success">
+      <i class="fas fa-download me-2"></i> دانلود آهنگ
+    </a>
+  </div>
+</div>
+    <!-- متن پایین -->
+    <div class="box-content p-4 text-center">
+      <p class="lead">
+        در این بخش با مفاهیم پایه ریاضی، منطق تحلیلی و روش‌های حل مسئله آشنا می‌شویم تا درک عمیق‌تری از ریاضیات پیدا کنیم.
+      </p>
+    </div>
+  </div>
+</div>
+<!-- footer -->
+ <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- معرفی معلم -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">درباره‌استاد</h5>
+        <p style="line-height: 1.8;">
+          من احمدرضا فراهانی هستم، با بیش از 3 سال تجربه تدریس ریاضی در دوره اول متوسطه. 
+          هدف من آموزش مفهومی، ساده و لذت‌بخش ریاضی برای همه‌ی دانش‌آموزان است.
+        </p>
+      </div>
+
+      <!-- لینک‌های آموزشی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">منابع آموزشی</h5>
+        <ul class="list-unstyled">
+          <li><a href="./ListLessons.html" class="footer-link">ویدیوهای آموزشی ریاضی</a></li>
+          <li><a href="#" class="footer-link">نمونه سوالات امتحانی</a></li>
+          <li><a href="#" class="footer-link">نکات کنکوری و تستی</a></li>
+          <li><a href="#" class="footer-link">برنامه کلاس‌های خصوصی</a></li>
+        </ul>
+      </div>
+
+      <!-- راه‌های ارتباطی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">ارتباط با استاد</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <i class="fa-solid fa-envelope me-2 text-primary"></i> 
+            <a href="mailto:teacher@example.com" class="footer-link">teacher@example.com</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-whatsapp me-2 text-success"></i> 
+            <a href="https://wa.me/989108571096" target="_blank" class="footer-link">ارتباط در واتساپ</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-telegram me-2 text-info"></i> 
+            <a href="https://t.me/sggsd80" target="_blank" class="footer-link">کانال تلگرام</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-instagram me-2 text-danger"></i> 
+            <a href="https://instagram.com/" target="_blank" class="footer-link">صفحه اینستاگرام</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <!-- کپی‌رایت -->
+    <div class="text-center small">
+      <p class="mb-0">
+        © 2025 تمامی حقوق برای <strong>استاد [نام شما]</strong> محفوظ است.  
+        طراحی با ❤️ و عشق به ریاضی
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>احمدرضا فراهانی — معلم ریاضی دوره اول متوسطه</title>
+
+  <!-- Bootstrap 5 -->
+  <!-- در صورت نداشتن Bootstrap Icons این لینک را به <head> اضافه کنید -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font (Vazirmatn) -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+   <link href="./assets/css/all.min.css" rel="stylesheet">
+    <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./assets/css/main.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./assets/img/logo.png">
+  <style>
+    .custom-alert {
+    display: none;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 12px;
+    font-size: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    animation: fadeIn 0.6s ease-in-out;
+    text-align: right;
+    direction: rtl;
+  }
+
+  .alert-success-custom {
+    background: linear-gradient(135deg, #e8f9f2, #d1f2e5);
+    border-right: 4px solid #28a745;
+    color: #155724;
+  }
+
+  .alert-error-custom {
+    background: linear-gradient(135deg, #fde8e8, #f9d6d5);
+    border-right: 4px solid #dc3545;
+    color: #721c24;
+  }
+
+  .custom-alert i {
+    margin-left: 6px;
+    font-size: 20px;
+    vertical-align: middle;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(5px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+    :root{
+      --accent:#0d6efd; /* Bootstrap primary blue */
+      --muted:#6c757d;
+      --card-bg: #ffffff;
+      --page-bg: #f8f9fa;
+    }
+
+    html,body{height:100%;}
+    body{
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: var(--page-bg);
+      color:#212529;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* Header */
+    .hero{
+      background: linear-gradient(180deg, rgba(13,110,253,0.08), rgba(13,110,253,0.03));
+      padding: 3.5rem 1rem;
+      border-radius: .75rem;
+    }
+
+    .profile-img{
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 6px solid #fff;
+      box-shadow: 0 6px 20px rgba(13,110,253,0.12);
+    }
+
+    .badge-round{
+      border-radius: 999px;
+      padding: .35rem .6rem;
+      font-weight:600;
+    }
+
+    /* Card styles */
+    .info-card{border-radius:12px; box-shadow: 0 6px 18px rgba(33,37,41,0.06);}
+
+    /* Footer */
+    footer{font-size:.9rem;color:var(--muted);}
+
+    /* Responsive tweaks */
+    @media(min-width:992px){
+      .hero{padding:4.5rem 2rem}
+    }
+
+    /* Small helper */
+    .muted{color:var(--muted)}
+
+  </style>
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg bg-light fixed-top">
+      <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- دکمه منو (راست در موبایل) -->
+        <button class="navbar-toggler order-1 order-lg-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- لوگو و نام سایت -->
+        <a class="navbar-brand d-flex align-items-center order-2 order-lg-1" href="#">
+          <!-- برای کنترل ترتیب داخل لینک -->
+          <span class="site-name order-2 order-lg-1 ms-2">ریاضی فراهانی</span>
+          <img src="./assets/img/logo.png" alt="لوگو" class="order-1 order-lg-2">
+        </a>
+
+        <!-- لینک‌ها -->
+        <div class="collapse navbar-collapse order-3" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./index.html">صفحه اصلی</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./courses.html">آموزش‌های رایگان</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="./contact.html">ارتباط با استاد</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+<main class="container">
+  <section class="hero mb-4">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h1 class="display-6 fw-bold mb-1">احمدرضا فراهانی</h1>
+        <p class="lead mb-2">معلم ریاضی دورهٔ اول متوسطه — اراک</p>
+        <div class="d-flex gap-2 align-items-center mb-3">
+          <span class="badge bg-primary badge-round">۴ سال سابقه تدریس</span>
+          <span class="text-muted">فارغ‌التحصیل رشتهٔ آموزش ریاضی، دانشگاه فرهنگیان اصفهان</span>
+        </div>
+        <p class="mb-0">تدریس ریاضی دورهٔ اول متوسطه با تمرکز بر درک مفهومی، حل مسئله و آماده‌سازی برای پایه‌های بالاتر. روش‌های آموزشی ترکیبی از توضیح مفهومی، تمرین‌های کاربردی و سنجش مستمر است.</p>
+
+        <div class="mt-4">
+          <a href="#contact" class="btn btn-primary me-2">درخواست کلاس</a>
+          <a href="#about" class="btn btn-outline-secondary">درباره بیشتر</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-center mt-4 mt-md-0">
+        <!-- جایگزین کردن src با عکس خودتان -->
+        <img src="./assets/img/imgprofile.jpg" alt="تصویر احمدرضا فراهانی" class="profile-img">
+        <div class="mt-3 muted">اراک — دسترسی حضوری و آنلاین</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="row g-3">
+    <div class="col-lg-8">
+      <div id="about" class="card p-3 info-card mb-3">
+        <div class="card-body">
+          <h3 class="card-title">درباره</h3>
+          <p class="card-text">من احمدرضا فراهانی هستم؛ معلم ریاضی پایه‌های دورهٔ اول متوسطه با ۴ سال تجربهٔ عملی در کلاس‌های حضوری و آنلاین در اراک. دورهٔ دانشگاهی‌ام را در دانشگاه فرهنگیان اصفهان در رشتهٔ آموزش ریاضی به پایان رساندم. معتقدم یادگیری ریاضی باید با علاقه، صبر و تمرین سیستماتیک همراه باشد؛ به همین دلیل کلاس‌های من شامل توضیح مفهومی، مثال‌های زندگی واقعی و تمرین‌های متنوع است تا هر دانش‌آموز با خیال راحت پیشرفت کند.</p>
+
+          <h5 class="mt-3">روش تدریس</h5>
+          <ul>
+            <li>تأکید بر فهم مفاهیم و نه حفظ فرمول‌ها</li>
+            <li>حل مسئله گام‌به‌گام و روش‌های متنوع حل</li>
+            <li>تعیین تکالیف پیوسته و بازخورد سریع</li>
+            <li>استفاده از ابزارهای دیجیتال برای تقویت یادگیری</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="experience" class="card p-3 info-card mb-3">
+        <div class="card-body">
+          <h3 class="card-title">سابقهٔ کاری</h3>
+          <div class="mb-2">
+            <h6 class="mb-0">معلم ریاضی — مدارس منطقه‌ای و دوره‌های آنلاین</h6>
+            <small class="text-muted">۴ سال</small>
+          </div>
+          <p class="mt-2">در طول این دوره، با دانش‌آموزان مختلف کار کرده‌ام؛ از تقویت پایه برای دانش‌آموزان ضعیف تا آماده‌سازی دانش‌آموزان قوی برای رقابت‌های درسی. تجربهٔ طراحی آزمون‌های تشخیصی و برنامهٔ شخصی‌سازی شدهٔ آموزشی را نیز دارم.</p>
+
+          <h5 class="mt-3">نمونه فعالیت‌ها</h5>
+          <ol>
+            <li>طراحی برنامهٔ آموزشی ۱۲ هفته‌ای برای پایهٔ هفتم</li>
+            <li>طراحی برنامهٔ آموزشی ۱۲ هفته‌ای برای پایهٔ هشتم</li>
+            <li>طراحی برنامهٔ آموزشی ۱۲ هفته‌ای برای پایهٔ نهم</li>
+            <li>برگزاری کلاس‌های تقویتی تابستانی</li>
+            <li>آموزش آنلاین با استفاده از صفحهٔ سفید دیجیتال</li>
+          </ol>
+        </div>
+      </div>
+
+      <div id="qualification" class="card p-3 info-card mb-3">
+        <div class="card-body">
+          <h3 class="card-title">تحصیلات و مدارک</h3>
+          <p class="mb-1"><strong>مدرک:</strong> کارشناسی آموزش ریاضی — دانشگاه فرهنگیان اصفهان</p>
+          <p class="mb-0"><strong>گرایش:</strong> آموزش ریاضی و روش‌های تدریس در دورهٔ اول متوسطه</p>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="col-lg-4">
+      <div class="card p-3 info-card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">اطلاعات تماس</h5>
+          <p class="mb-1"><strong>شهر:</strong> اراک</p>
+          <p class="mb-1"><strong>دسترسی:</strong> حضوری و آنلاین</p>
+          <p class="mb-1"><strong>زمان‌بندی:</strong> هماهنگی از طریق پیام یا تماس</p>
+          <a href="#contact" class="btn btn-outline-primary mt-2">رزرو جلسه</a>
+        </div>
+      </div>
+
+      <!-- <div class="card p-3 info-card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">مهارت‌ها</h5>
+          <div class="d-flex flex-column gap-2">
+            <div>
+              <div class="d-flex justify-content-between"><small>تدریس مفاهیم پایه</small><small class="muted">عالی</small></div>
+              <div class="progress" style="height:8px"><div class="progress-bar" role="progressbar" style="width:95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between"><small>حل مسئله و خلاقیت</small><small class="muted">خیلی خوب</small></div>
+              <div class="progress" style="height:8px"><div class="progress-bar" role="progressbar" style="width:85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between"><small>آموزش آنلاین</small><small class="muted">خوب</small></div>
+              <div class="progress" style="height:8px"><div class="progress-bar" role="progressbar" style="width:75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div></div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <div class="card p-3 info-card">
+        <div class="card-body">
+          <h5 class="card-title">گواهینامه‌ها</h5>
+          <ul class="mb-0">
+            <li>مدرک آموزش ریاضی — دانشگاه فرهنگیان اصفهان</li>
+            <li>دورهٔ روش‌های تدریس فعال (داخلی)</li>
+          </ul>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+
+<section id="contact" class="card p-3 info-card mt-4">
+  <div class="card-body">
+    <h3 class="card-title">تماس و درخواست جلسه</h3>
+    <p class="muted">
+      لطفاً فرم زیر را پر کنید تا برای هماهنگی زمان جلسه با شما تماس گرفته شود
+      
+    </p>
+
+    <!-- باکس پیام -->
+    <div id="form-alert" class="custom-alert"></div>
+
+    <form name="contact" method="POST" data-netlify="true" class="row g-3 needs-validation">
+      <input type="hidden" name="form-name" value="contact" />
+
+      <div class="col-md-6">
+        <label for="name" class="form-label">نام و نام خانوادگی</label>
+        <input type="text" class="form-control" id="name" name="name" required />
+      </div>
+
+      <div class="col-md-6">
+        <label for="phone" class="form-label">شماره تماس </label>
+        <input type="text" class="form-control" id="phone" name="phone" required />
+      </div>
+
+      <div class="col-12">
+        <label for="message" class="form-label">پیام / درخواست</label>
+        <textarea class="form-control" id="message" name="message" rows="3"></textarea>
+      </div>
+
+      <div class="col-12">
+        <button class="btn btn-primary" type="submit">ارسال درخواست</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+ 
+
+</main>
+<!-- footer -->
+ <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- معرفی معلم -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">درباره‌استاد</h5>
+        <p style="line-height: 1.8;">
+          من احمدرضا فراهانی هستم، با بیش از 3 سال تجربه تدریس ریاضی در دوره اول متوسطه. 
+          هدف من آموزش مفهومی، ساده و لذت‌بخش ریاضی برای همه‌ی دانش‌آموزان است.
+        </p>
+      </div>
+
+      <!-- لینک‌های آموزشی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">منابع آموزشی</h5>
+        <ul class="list-unstyled">
+          <li><a href="./ListLessons.html" class="footer-link">ویدیوهای آموزشی ریاضی</a></li>
+          <li><a href="#" class="footer-link">نمونه سوالات امتحانی</a></li>
+          <li><a href="#" class="footer-link">نکات کنکوری و تستی</a></li>
+          <li><a href="#" class="footer-link">برنامه کلاس‌های خصوصی</a></li>
+        </ul>
+      </div>
+
+      <!-- راه‌های ارتباطی -->
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold mb-3">ارتباط با استاد</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <i class="fa-solid fa-envelope me-2 text-primary"></i> 
+            <a href="mailto:teacher@example.com" class="footer-link">teacher@example.com</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-whatsapp me-2 text-success"></i> 
+            <a href="https://wa.me/989108571096" target="_blank" class="footer-link">ارتباط در واتساپ</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-telegram me-2 text-info"></i> 
+            <a href="https://t.me/sggsd80" target="_blank" class="footer-link">کانال تلگرام</a>
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-instagram me-2 text-danger"></i> 
+            <a href="https://instagram.com/" target="_blank" class="footer-link">صفحه اینستاگرام</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <!-- کپی‌رایت -->
+    <div class="text-center small">
+      <p class="mb-0">
+        © 2025 تمامی حقوق برای <strong>استاد [نام شما]</strong> محفوظ است.  
+       طراحی توسط 
+       <a href="https://willowdesign.ir/" style="text-decoration: none; ">ویلو دیزاین</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js" crossorigin="anonymous"></script>
+
+<script>
+  (function () {
+    "use strict";
+    var forms = document.querySelectorAll(".needs-validation");
+    var alertBox = document.getElementById("form-alert");
+
+    Array.prototype.slice.call(forms).forEach(function (form) {
+      form.addEventListener(
+        "submit",
+        function (event) {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          } else {
+            event.preventDefault();
+            const formData = new FormData(form);
+
+            fetch("/", {
+              method: "POST",
+              body: formData,
+            })
+              .then(() => {
+                alertBox.style.display = "block";
+                alertBox.className = "custom-alert alert-success-custom";
+                alertBox.innerHTML =
+                  '<i class="bi bi-check-circle-fill"></i> درخواست شما با موفقیت ثبت شد. در اولین فرصت جهت هماهنگی تماس گرفته خواهد شد.';
+                form.reset();
+                form.classList.remove("was-validated");
+              })
+              .catch(() => {
+                alertBox.style.display = "block";
+                alertBox.className = "custom-alert alert-error-custom";
+                alertBox.innerHTML =
+                  '<i class="bi bi-x-circle-fill"></i> متأسفانه خطایی رخ داد. لطفاً دوباره تلاش کنید.';
+              });
+          }
+          form.classList.add("was-validated");
+        },
+        false
+      );
+    });
+  })();
+</script>
+
+
+</body>
+</html>
